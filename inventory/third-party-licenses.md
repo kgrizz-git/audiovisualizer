@@ -1,6 +1,6 @@
 # Third-Party License Inventory
 
-Last reviewed: 2026-11-18
+Last reviewed: 2026-12-07
 Last human reviewed: 2026-09-16
 
 This document catalogs third-party dependencies and their licenses for compliance,
@@ -210,7 +210,7 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `magic-string` (v1.4.5) — MIT ([source](https://github.com/Rich-Harris/magic-string)) — see `node_modules/magic-string/`
 - `magicast` (v0.5.5) — MIT ([source](https://github.com/unjs/magicast)) — see `node_modules/magicast/`
 - `meshoptimizer` (v1.1.1) — MIT ([source](https://github.com/zeux/meshoptimizer)) — see `node_modules/meshoptimizer/`
-- `minimatch` (v11.0.9) — BlueOak-1.0.0 ([source](https://github.com/isaacs/minimatch)) — see `node_modules/minimatch/`
+- `minimatch` (v11.0.10) — BlueOak-1.0.0 ([source](https://github.com/isaacs/minimatch)) — see `node_modules/minimatch/`
 - `ms` (v2.1.3) — MIT ([source](https://github.com/vercel/ms)) — see `node_modules/ms/`
 - `nanoid` (v3.3.20) — MIT ([source](https://github.com/ai/nanoid)) — see `node_modules/nanoid/`
 - `natural-compare` (v1.4.0) — MIT ([source](https://github.com/litejs/natural-compare-lite)) — see `node_modules/natural-compare/`

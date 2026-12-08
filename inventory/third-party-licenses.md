@@ -165,7 +165,7 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `brace-expansion` (v5.0.13) — MIT ([source](https://github.com/juliangruber/brace-expansion)) — see `node_modules/brace-expansion/`
 - `cacheable` (v2.5.0) — MIT ([source](https://github.com/jaredwray/cacheable)) — see `node_modules/cacheable/`
 - `chai` (v6.3.0) — MIT ([source](https://github.com/chaijs/chai)) — see `node_modules/chai/`
-- `cross-spawn` (v7.0.6) — MIT ([source](https://github.com/moxystudio/node-cross-spawn)) — see `node_modules/cross-spawn/`
+- `cross-spawn` (v7.1.2) — MIT ([source](https://github.com/moxystudio/node-cross-spawn)) — see `node_modules/cross-spawn/`
 - `debug` (v4.4.3) — MIT ([source](https://github.com/debug-js/debug)) — see `node_modules/debug/`
 - `deep-is` (v0.1.4) — MIT ([source](https://github.com/thlorenz/deep-is)) — see `node_modules/deep-is/`
 - `detect-libc` (v2.1.2) — Apache-2.0 ([source](https://github.com/lovell/detect-libc)) — see `node_modules/detect-libc/`

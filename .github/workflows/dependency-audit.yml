@@ -23,8 +23,9 @@ name: Dependency audit
 
 on:
   schedule:
-    # Mondays 05:17 UTC — off the top of the hour to avoid scheduler congestion.
-    - cron: "17 5 * * 1"
+    # Fridays 12:17 UTC (Friday morning US) — off the top of the hour to avoid
+    # scheduler congestion.
+    - cron: "17 12 * * 5"
   workflow_dispatch:
 
 permissions:

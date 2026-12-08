@@ -40,6 +40,19 @@ Last reviewed: 2026-10-15
   instead of raising `KeyError`. SemVer: none (CI).
 
 ### Changed
+- Security (dev toolchain): locked `cross-spawn` 7.0.6 → 7.1.2, closing the critical
+  Windows command-injection advisory GHSA-ghv9-86vm-4v8m plus GHSA-m6qr-m48x-3xhh and
+  GHSA-w3gc-668g-rf8f (both high). This was the finding that turned the scheduled
+  dependency audit red: `cross-spawn` is a transitive dev dependency of `eslint`
+  (`^7.0.6`, so the fix is an in-range lockfile refresh). Together with the
+  `minimatch` 11.0.10 bump from Dependabot PR #38, `npm audit` now reports 0
+  vulnerabilities. Dev-only; no production dependency touched. SemVer: **PATCH** if
+  released (security, dev tooling).
+- CI: the two weekly security workflows move from Mondays to Fridays to land in the
+  working week — `dependency-audit.yml` now `17 12 * * 5` (Fridays 12:17 UTC) and
+  `zizmor.yml` `23 12 * * 5` (Fridays 12:23 UTC), keeping the 6-minute offset and the
+  off-the-hour start. Cadence is still weekly, and `workflow_dispatch` is unchanged.
+  SemVer: none (CI).
 - Security (dev toolchain): `eslint` 10.14.0 → 10.15.0 and `typescript-eslint`
   8.72.2 → 8.73.0, which resolves the locked `minimatch` to 11.0.9 and closes
   Dependabot alert #10 (GHSA-g3hv-75wg-m249, medium: glob-pattern amplification

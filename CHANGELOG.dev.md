@@ -10,7 +10,7 @@ Last reviewed: 2026-10-15
 ### Added
 - CI: full zizmor workflow audit
   ([`.github/workflows/zizmor.yml`](.github/workflows/zizmor.yml)) on PRs/pushes touching
-  workflows or Dependabot config, weekly (Mondays 05:23 UTC) and `workflow_dispatch`. Runs
+  workflows or Dependabot config, weekly (Fridays 12:23 UTC) and `workflow_dispatch`. Runs
   every default zizmor 1.31.0 audit online, including `impostor-commit` (pinned SHA must be a
   real commit in the action's repo), `ref-version-mismatch`, `unpinned-uses` and
   `known-vulnerable-actions`; any finding fails the job. Supersedes the
@@ -19,7 +19,7 @@ Last reviewed: 2026-10-15
 - CI: in the `vulnerable-actions` job, the zizmor JSON report is now written to `$RUNNER_TEMP` instead of the checkout, so a PR that commits a `zizmor.json` symlink cannot make the shell redirect truncate a workflow file before zizmor scans it (hiding a vulnerable action). SemVer: none (CI).
 - CI: weekly scheduled dependency audit
   ([`.github/workflows/dependency-audit.yml`](.github/workflows/dependency-audit.yml),
-  Mondays 05:17 UTC + `workflow_dispatch`, `contents: read`) running
+  Fridays 12:17 UTC + `workflow_dispatch`, `contents: read`) running
   `npm audit --audit-level=high` against `package-lock.json` as a hard gate, so a newly
   published high/critical advisory turns CI red even when no pushes/PRs happen.
   Same scope, Node 24, and action versions as `ci.yml`; `ci.yml` unchanged.
@@ -48,11 +48,6 @@ Last reviewed: 2026-10-15
   `minimatch` 11.0.10 bump from Dependabot PR #38, `npm audit` now reports 0
   vulnerabilities. Dev-only; no production dependency touched. SemVer: **PATCH** if
   released (security, dev tooling).
-- CI: the two weekly security workflows move from Mondays to Fridays to land in the
-  working week — `dependency-audit.yml` now `17 12 * * 5` (Fridays 12:17 UTC) and
-  `zizmor.yml` `23 12 * * 5` (Fridays 12:23 UTC), keeping the 6-minute offset and the
-  off-the-hour start. Cadence is still weekly, and `workflow_dispatch` is unchanged.
-  SemVer: none (CI).
 - Security (dev toolchain): `eslint` 10.14.0 → 10.15.0 and `typescript-eslint`
   8.72.2 → 8.73.0, which resolves the locked `minimatch` to 11.0.9 and closes
   Dependabot alert #10 (GHSA-g3hv-75wg-m249, medium: glob-pattern amplification

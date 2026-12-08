@@ -10,7 +10,7 @@ Last reviewed: 2026-10-15
 ### Added
 - CI: full zizmor workflow audit
   ([`.github/workflows/zizmor.yml`](.github/workflows/zizmor.yml)) on PRs/pushes touching
-  workflows or Dependabot config, weekly (Mondays 05:23 UTC) and `workflow_dispatch`. Runs
+  workflows or Dependabot config, weekly (Fridays 12:23 UTC) and `workflow_dispatch`. Runs
   every default zizmor 1.31.0 audit online, including `impostor-commit` (pinned SHA must be a
   real commit in the action's repo), `ref-version-mismatch`, `unpinned-uses` and
   `known-vulnerable-actions`; any finding fails the job. Supersedes the
@@ -19,7 +19,7 @@ Last reviewed: 2026-10-15
 - CI: in the `vulnerable-actions` job, the zizmor JSON report is now written to `$RUNNER_TEMP` instead of the checkout, so a PR that commits a `zizmor.json` symlink cannot make the shell redirect truncate a workflow file before zizmor scans it (hiding a vulnerable action). SemVer: none (CI).
 - CI: weekly scheduled dependency audit
   ([`.github/workflows/dependency-audit.yml`](.github/workflows/dependency-audit.yml),
-  Mondays 05:17 UTC + `workflow_dispatch`, `contents: read`) running
+  Fridays 12:17 UTC + `workflow_dispatch`, `contents: read`) running
   `npm audit --audit-level=high` against `package-lock.json` as a hard gate, so a newly
   published high/critical advisory turns CI red even when no pushes/PRs happen.
   Same scope, Node 24, and action versions as `ci.yml`; `ci.yml` unchanged.
@@ -40,6 +40,14 @@ Last reviewed: 2026-10-15
   instead of raising `KeyError`. SemVer: none (CI).
 
 ### Changed
+- Security (dev toolchain): locked `cross-spawn` 7.0.6 → 7.1.2, closing the critical
+  Windows command-injection advisory GHSA-ghv9-86vm-4v8m plus GHSA-m6qr-m48x-3xhh and
+  GHSA-w3gc-668g-rf8f (both high). This was the finding that turned the scheduled
+  dependency audit red: `cross-spawn` is a transitive dev dependency of `eslint`
+  (`^7.0.6`, so the fix is an in-range lockfile refresh). Together with the
+  `minimatch` 11.0.10 bump from Dependabot PR #38, `npm audit` now reports 0
+  vulnerabilities. Dev-only; no production dependency touched. SemVer: **PATCH** if
+  released (security, dev tooling).
 - Security (dev toolchain): `eslint` 10.14.0 → 10.15.0 and `typescript-eslint`
   8.72.2 → 8.73.0, which resolves the locked `minimatch` to 11.0.9 and closes
   Dependabot alert #10 (GHSA-g3hv-75wg-m249, medium: glob-pattern amplification

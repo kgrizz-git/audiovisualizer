@@ -37,8 +37,9 @@ on:
       - ".github/dependabot.yml"
       - "ci/examples/**"
   schedule:
-    # Mondays 05:23 UTC — off the top of the hour to avoid scheduler congestion.
-    - cron: "23 5 * * 1"
+    # Fridays 12:23 UTC (Friday morning US) — off the top of the hour to avoid
+    # scheduler congestion.
+    - cron: "23 12 * * 5"
   workflow_dispatch:
 
 permissions:

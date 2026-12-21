@@ -1,6 +1,6 @@
 # Third-Party License Inventory
 
-Last reviewed: 2026-12-07
+Last reviewed: 2026-12-18
 Last human reviewed: 2026-09-16
 
 This document catalogs third-party dependencies and their licenses for compliance,
@@ -25,13 +25,13 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 
 - `@eslint/js` (v10.0.1) — MIT ([source](https://github.com/eslint/eslint)) — see `node_modules/@eslint/js/`
 - `@types/three` (v0.187.0) — MIT ([source](https://github.com/DefinitelyTyped/DefinitelyTyped)) — see `node_modules/@types/three/`
-- `@vitest/coverage-v8` (v5.1.0) — MIT ([source](https://github.com/vitest-dev/vitest)) — see `node_modules/@vitest/coverage-v8/`
+- `@vitest/coverage-v8` (v5.1.2) — MIT ([source](https://github.com/vitest-dev/vitest)) — see `node_modules/@vitest/coverage-v8/`
 - `esbuild` (v0.28.2) — MIT ([source](https://github.com/evanw/esbuild)) — see `node_modules/esbuild/`
-- `eslint` (v10.15.0) — MIT ([source](https://github.com/eslint/eslint)) — see `node_modules/eslint/`
+- `eslint` (v10.16.0) — MIT ([source](https://github.com/eslint/eslint)) — see `node_modules/eslint/`
 - `typescript` (v5.9.3) — Apache-2.0 ([source](https://github.com/microsoft/TypeScript)) — see `node_modules/typescript/`
-- `typescript-eslint` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/typescript-eslint/`
-- `vite` (v8.3.8) — MIT ([source](https://github.com/vitejs/vite)) — see `node_modules/vite/`
-- `vitest` (v5.1.0) — MIT ([source](https://github.com/vitest-dev/vitest)) — see `node_modules/vitest/`
+- `typescript-eslint` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/typescript-eslint/`
+- `vite` (v8.4.2) — MIT ([source](https://github.com/vitejs/vite)) — see `node_modules/vite/`
+- `vitest` (v5.1.2) — MIT ([source](https://github.com/vitest-dev/vitest)) — see `node_modules/vitest/`
 
 ## Transitive Production Dependencies
 
@@ -67,9 +67,6 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `@cacheable/memory` (v2.2.0) — MIT ([source](https://github.com/jaredwray/cacheable)) — see `node_modules/@cacheable/memory/`
 - `@cacheable/utils` (v2.5.0) — MIT ([source](https://github.com/jaredwray/cacheable)) — see `node_modules/@cacheable/utils/`
 - `@dimforge/rapier3d-compat` (v0.12.0) — Apache-2.0 ([source](https://github.com/dimforge/rapier.js)) — see `node_modules/@dimforge/rapier3d-compat/`
-- `@emnapi/core` (v2.0.0-beta.2) — MIT — see `node_modules/@emnapi/core/`
-- `@emnapi/runtime` (v2.0.0-beta.2) — MIT — see `node_modules/@emnapi/runtime/`
-- `@emnapi/wasi-threads` (v2.2.0) — MIT — see `node_modules/@emnapi/wasi-threads/`
 - `@esbuild/aix-ppc64` (v0.28.2) — MIT — see `node_modules/@esbuild/aix-ppc64/`
 - `@esbuild/android-arm` (v0.28.2) — MIT — see `node_modules/@esbuild/android-arm/`
 - `@esbuild/android-arm64` (v0.28.2) — MIT — see `node_modules/@esbuild/android-arm64/`
@@ -98,7 +95,7 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `@esbuild/win32-x64` (v0.28.2) — MIT — see `node_modules/@esbuild/win32-x64/`
 - `@eslint-community/eslint-utils` (v4.10.1) — MIT ([source](https://github.com/eslint-community/eslint-utils)) — see `node_modules/@eslint-community/eslint-utils/`
 - `@eslint-community/regexpp` (v4.12.2) — MIT ([source](https://github.com/eslint-community/regexpp)) — see `node_modules/@eslint-community/regexpp/`
-- `@eslint/config-array` (v0.23.6) — Apache-2.0 ([source](https://github.com/eslint/rewrite)) — see `node_modules/@eslint/config-array/`
+- `@eslint/config-array` (v0.23.7) — Apache-2.0 ([source](https://github.com/eslint/rewrite)) — see `node_modules/@eslint/config-array/`
 - `@eslint/config-helpers` (v0.7.0) — Apache-2.0 ([source](https://github.com/eslint/rewrite)) — see `node_modules/@eslint/config-helpers/`
 - `@eslint/core` (v1.2.1) — Apache-2.0 ([source](https://github.com/eslint/rewrite)) — see `node_modules/@eslint/core/`
 - `@eslint/object-schema` (v3.0.5) — Apache-2.0 ([source](https://github.com/eslint/rewrite)) — see `node_modules/@eslint/object-schema/`
@@ -109,32 +106,30 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `@humanwhocodes/module-importer` (v1.0.1) — Apache-2.0 ([source](https://github.com/humanwhocodes/module-importer)) — see `node_modules/@humanwhocodes/module-importer/`
 - `@humanwhocodes/retry` (v0.4.3) — Apache-2.0 ([source](https://github.com/humanwhocodes/retry)) — see `node_modules/@humanwhocodes/retry/`
 - `@isaacs/nonrecursive-glob-match` (v1.1.0) — BlueOak-1.0.0 — see `node_modules/@isaacs/nonrecursive-glob-match/`
-- `@jridgewell/resolve-uri` (v3.1.2) — MIT ([source](https://github.com/jridgewell/resolve-uri)) — see `node_modules/@jridgewell/resolve-uri/`
+- `@jridgewell/resolve-uri` (v3.1.3) — MIT ([source](https://github.com/jridgewell/resolve-uri)) — see `node_modules/@jridgewell/resolve-uri/`
 - `@jridgewell/sourcemap-codec` (v1.6.0) — MIT ([source](https://github.com/jridgewell/sourcemaps)) — see `node_modules/@jridgewell/sourcemap-codec/`
 - `@jridgewell/trace-mapping` (v0.3.31) — MIT ([source](https://github.com/jridgewell/sourcemaps)) — see `node_modules/@jridgewell/trace-mapping/`
 - `@keyv/bigmap` (v1.3.1) — MIT ([source](https://github.com/jaredwray/keyv)) — see `node_modules/@keyv/bigmap/`
 - `@keyv/serialize` (v1.1.1) — MIT ([source](https://github.com/jaredwray/keyv)) — see `node_modules/@keyv/serialize/`
-- `@napi-rs/wasm-runtime` (v1.2.6) — MIT — see `node_modules/@napi-rs/wasm-runtime/`
-- `@oxc-project/types` (v0.156.0) — MIT ([source](https://github.com/oxc-project/oxc)) — see `node_modules/@oxc-project/types/`
-- `@rolldown/binding-android-arm-eabi` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-android-arm-eabi/`
-- `@rolldown/binding-android-arm64` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-android-arm64/`
-- `@rolldown/binding-darwin-arm64` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-darwin-arm64/`
-- `@rolldown/binding-darwin-x64` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-darwin-x64/`
-- `@rolldown/binding-freebsd-x64` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-freebsd-x64/`
-- `@rolldown/binding-linux-arm-gnueabihf` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-linux-arm-gnueabihf/`
-- `@rolldown/binding-linux-arm64-gnu` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-linux-arm64-gnu/`
-- `@rolldown/binding-linux-arm64-musl` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-linux-arm64-musl/`
-- `@rolldown/binding-linux-ppc64-gnu` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-linux-ppc64-gnu/`
-- `@rolldown/binding-linux-s390x-gnu` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-linux-s390x-gnu/`
-- `@rolldown/binding-linux-x64-gnu` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-linux-x64-gnu/`
-- `@rolldown/binding-linux-x64-musl` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-linux-x64-musl/`
-- `@rolldown/binding-openharmony-arm64` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-openharmony-arm64/`
-- `@rolldown/binding-wasm32-wasi` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-wasm32-wasi/`
-- `@rolldown/binding-win32-arm64-msvc` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-win32-arm64-msvc/`
-- `@rolldown/binding-win32-x64-msvc` (v1.2.19) — MIT — see `node_modules/@rolldown/binding-win32-x64-msvc/`
-- `@rolldown/pluginutils` (v1.1.0) — MIT ([source](https://github.com/rolldown/plugins)) — see `node_modules/@rolldown/pluginutils/`
+- `@oxc-project/types` (v0.161.0) — MIT ([source](https://github.com/oxc-project/oxc)) — see `node_modules/@oxc-project/types/`
+- `@rolldown/binding-android-arm-eabi` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-android-arm-eabi/`
+- `@rolldown/binding-android-arm64` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-android-arm64/`
+- `@rolldown/binding-darwin-arm64` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-darwin-arm64/`
+- `@rolldown/binding-darwin-x64` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-darwin-x64/`
+- `@rolldown/binding-freebsd-x64` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-freebsd-x64/`
+- `@rolldown/binding-linux-arm-gnueabihf` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-linux-arm-gnueabihf/`
+- `@rolldown/binding-linux-arm64-gnu` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-linux-arm64-gnu/`
+- `@rolldown/binding-linux-arm64-musl` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-linux-arm64-musl/`
+- `@rolldown/binding-linux-ppc64-gnu` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-linux-ppc64-gnu/`
+- `@rolldown/binding-linux-s390x-gnu` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-linux-s390x-gnu/`
+- `@rolldown/binding-linux-x64-gnu` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-linux-x64-gnu/`
+- `@rolldown/binding-linux-x64-musl` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-linux-x64-musl/`
+- `@rolldown/binding-openharmony-arm64` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-openharmony-arm64/`
+- `@rolldown/binding-wasm32-wasi` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-wasm32-wasi/`
+- `@rolldown/binding-win32-arm64-msvc` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-win32-arm64-msvc/`
+- `@rolldown/binding-win32-x64-msvc` (v1.4.0) — MIT — see `node_modules/@rolldown/binding-win32-x64-msvc/`
+- `@rolldown/pluginutils` (v1.1.2) — MIT ([source](https://github.com/rolldown/plugins)) — see `node_modules/@rolldown/pluginutils/`
 - `@tweenjs/tween.js` (v23.1.3) — MIT ([source](https://github.com/tweenjs/tween.js)) — see `node_modules/@tweenjs/tween.js/`
-- `@tybys/wasm-util` (v0.10.4) — MIT — see `node_modules/@tybys/wasm-util/`
 - `@types/chai` (v5.2.3) — MIT ([source](https://github.com/DefinitelyTyped/DefinitelyTyped)) — see `node_modules/@types/chai/`
 - `@types/deep-eql` (v4.0.2) — MIT ([source](https://github.com/DefinitelyTyped/DefinitelyTyped)) — see `node_modules/@types/deep-eql/`
 - `@types/esrecurse` (v4.3.1) — MIT ([source](https://github.com/DefinitelyTyped/DefinitelyTyped)) — see `node_modules/@types/esrecurse/`
@@ -142,25 +137,25 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `@types/json-schema` (v7.0.15) — MIT ([source](https://github.com/DefinitelyTyped/DefinitelyTyped)) — see `node_modules/@types/json-schema/`
 - `@types/stats.js` (v0.17.4) — MIT ([source](https://github.com/DefinitelyTyped/DefinitelyTyped)) — see `node_modules/@types/stats.js/`
 - `@types/webxr` (v0.5.24) — MIT ([source](https://github.com/DefinitelyTyped/DefinitelyTyped)) — see `node_modules/@types/webxr/`
-- `@typescript-eslint/eslint-plugin` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/eslint-plugin/`
-- `@typescript-eslint/parser` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/parser/`
-- `@typescript-eslint/project-service` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/project-service/`
-- `@typescript-eslint/scope-manager` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/scope-manager/`
-- `@typescript-eslint/tsconfig-utils` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/tsconfig-utils/`
-- `@typescript-eslint/type-utils` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/type-utils/`
-- `@typescript-eslint/types` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/types/`
-- `@typescript-eslint/typescript-estree` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/typescript-estree/`
-- `@typescript-eslint/utils` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/utils/`
-- `@typescript-eslint/visitor-keys` (v8.73.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/visitor-keys/`
-- `@vitest/istanbul-lib-coverage` (v2.1.0) — MIT ([source](https://github.com/vitest-dev/istanbuljs)) — see `node_modules/@vitest/istanbul-lib-coverage/`
-- `@vitest/istanbul-lib-report` (v2.1.0) — MIT ([source](https://github.com/vitest-dev/istanbuljs)) — see `node_modules/@vitest/istanbul-lib-report/`
-- `@vitest/mocker` (v5.1.0) — MIT ([source](https://github.com/vitest-dev/vitest)) — see `node_modules/@vitest/mocker/`
-- `@vitest/spy` (v5.1.0) — MIT ([source](https://github.com/vitest-dev/vitest)) — see `node_modules/@vitest/spy/`
+- `@typescript-eslint/eslint-plugin` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/eslint-plugin/`
+- `@typescript-eslint/parser` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/parser/`
+- `@typescript-eslint/project-service` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/project-service/`
+- `@typescript-eslint/scope-manager` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/scope-manager/`
+- `@typescript-eslint/tsconfig-utils` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/tsconfig-utils/`
+- `@typescript-eslint/type-utils` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/type-utils/`
+- `@typescript-eslint/types` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/types/`
+- `@typescript-eslint/typescript-estree` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/typescript-estree/`
+- `@typescript-eslint/utils` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/utils/`
+- `@typescript-eslint/visitor-keys` (v8.75.0) — MIT ([source](https://github.com/typescript-eslint/typescript-eslint)) — see `node_modules/@typescript-eslint/visitor-keys/`
+- `@vitest/istanbul-lib-coverage` (v2.1.2) — MIT ([source](https://github.com/vitest-dev/istanbuljs)) — see `node_modules/@vitest/istanbul-lib-coverage/`
+- `@vitest/istanbul-lib-report` (v2.1.2) — MIT ([source](https://github.com/vitest-dev/istanbuljs)) — see `node_modules/@vitest/istanbul-lib-report/`
+- `@vitest/mocker` (v5.1.2) — MIT ([source](https://github.com/vitest-dev/vitest)) — see `node_modules/@vitest/mocker/`
+- `@vitest/spy` (v5.1.2) — MIT ([source](https://github.com/vitest-dev/vitest)) — see `node_modules/@vitest/spy/`
 - `acorn` (v8.17.0) — MIT ([source](https://github.com/acornjs/acorn)) — see `node_modules/acorn/`
 - `acorn-jsx` (v5.3.2) — MIT ([source](https://github.com/acornjs/acorn-jsx)) — see `node_modules/acorn-jsx/`
 - `ajv` (v6.15.0) — MIT ([source](https://github.com/ajv-validator/ajv)) — see `node_modules/ajv/`
 - `assertion-error` (v2.0.1) — MIT ([source](https://github.com/chaijs/assertion-error)) — see `node_modules/assertion-error/`
-- `ast-v8-to-istanbul` (v1.0.7) — MIT ([source](https://github.com/AriPerkkio/ast-v8-to-istanbul)) — see `node_modules/ast-v8-to-istanbul/`
+- `ast-v8-to-istanbul` (v1.1.1) — MIT ([source](https://github.com/AriPerkkio/ast-v8-to-istanbul)) — see `node_modules/ast-v8-to-istanbul/`
 - `balanced-match` (v4.0.4) — MIT ([source](https://github.com/juliangruber/balanced-match)) — see `node_modules/balanced-match/`
 - `brace-expansion` (v5.0.13) — MIT ([source](https://github.com/juliangruber/brace-expansion)) — see `node_modules/brace-expansion/`
 - `cacheable` (v2.5.0) — MIT ([source](https://github.com/jaredwray/cacheable)) — see `node_modules/cacheable/`
@@ -196,12 +191,12 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `hookified` (v1.15.1) — MIT ([source](https://github.com/jaredwray/hookified)) — see `node_modules/hookified/`
 - `hookified` (v2.2.0) — MIT ([source](https://github.com/jaredwray/hookified)) — see `node_modules/hookified/`
 - `ignore` (v5.3.2) — MIT ([source](https://github.com/kaelzhang/node-ignore)) — see `node_modules/ignore/`
-- `ignore` (v7.0.16) — MIT ([source](https://github.com/kaelzhang/node-ignore)) — see `node_modules/ignore/`
+- `ignore` (v7.0.17) — MIT ([source](https://github.com/kaelzhang/node-ignore)) — see `node_modules/ignore/`
 - `imurmurhash` (v0.1.4) — MIT ([source](https://github.com/jensyt/imurmurhash-js)) — see `node_modules/imurmurhash/`
 - `is-extglob` (v2.1.1) — MIT ([source](https://github.com/jonschlinkert/is-extglob)) — see `node_modules/is-extglob/`
 - `is-glob` (v4.0.3) — MIT ([source](https://github.com/micromatch/is-glob)) — see `node_modules/is-glob/`
 - `isexe` (v2.0.0) — ISC ([source](https://github.com/isaacs/isexe)) — see `node_modules/isexe/`
-- `js-tokens` (v10.0.0) — MIT ([source](https://github.com/lydell/js-tokens)) — see `node_modules/js-tokens/`
+- `js-tokens` (v10.0.2) — MIT ([source](https://github.com/lydell/js-tokens)) — see `node_modules/js-tokens/`
 - `json-schema-traverse` (v0.4.1) — MIT ([source](https://github.com/epoberezkin/json-schema-traverse)) — see `node_modules/json-schema-traverse/`
 - `json-stable-stringify-without-jsonify` (v1.0.1) — MIT ([source](https://github.com/samn/json-stable-stringify)) — see `node_modules/json-stable-stringify-without-jsonify/`
 - `keyv` (v5.6.0) — MIT ([source](https://github.com/jaredwray/keyv)) — see `node_modules/keyv/`
@@ -213,6 +208,7 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `minimatch` (v11.0.10) — BlueOak-1.0.0 ([source](https://github.com/isaacs/minimatch)) — see `node_modules/minimatch/`
 - `ms` (v2.1.3) — MIT ([source](https://github.com/vercel/ms)) — see `node_modules/ms/`
 - `nanoid` (v3.3.20) — MIT ([source](https://github.com/ai/nanoid)) — see `node_modules/nanoid/`
+- `napi-windows-process-start-time` (v0.1.0) — MIT — see `node_modules/napi-windows-process-start-time/`
 - `natural-compare` (v1.4.0) — MIT ([source](https://github.com/litejs/natural-compare-lite)) — see `node_modules/natural-compare/`
 - `obug` (v3.0.0) — MIT ([source](https://github.com/sxzz/obug)) — see `node_modules/obug/`
 - `optionator` (v0.9.4) — MIT ([source](https://github.com/gkz/optionator)) — see `node_modules/optionator/`
@@ -222,22 +218,21 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 - `path-key` (v3.1.1) — MIT ([source](https://github.com/sindresorhus/path-key)) — see `node_modules/path-key/`
 - `picocolors` (v1.1.1) — ISC ([source](https://github.com/alexeyraspopov/picocolors)) — see `node_modules/picocolors/`
 - `picomatch` (v4.0.7) — MIT ([source](https://github.com/micromatch/picomatch)) — see `node_modules/picomatch/`
-- `postcss` (v8.5.32) — MIT ([source](https://github.com/postcss/postcss)) — see `node_modules/postcss/`
+- `postcss` (v8.5.35) — MIT ([source](https://github.com/postcss/postcss)) — see `node_modules/postcss/`
 - `prelude-ls` (v1.2.1) — MIT ([source](https://github.com/gkz/prelude-ls)) — see `node_modules/prelude-ls/`
 - `punycode` (v2.3.1) — MIT ([source](https://github.com/mathiasbynens/punycode.js)) — see `node_modules/punycode/`
 - `qified` (v0.10.1) — MIT ([source](https://github.com/jaredwray/qified)) — see `node_modules/qified/`
-- `rolldown` (v1.2.19) — MIT ([source](https://github.com/rolldown/rolldown)) — see `node_modules/rolldown/`
+- `rolldown` (v1.4.0) — MIT ([source](https://github.com/rolldown/rolldown)) — see `node_modules/rolldown/`
 - `semver` (v7.8.6) — ISC ([source](https://github.com/npm/node-semver)) — see `node_modules/semver/`
 - `shebang-command` (v2.0.0) — MIT ([source](https://github.com/kevva/shebang-command)) — see `node_modules/shebang-command/`
 - `shebang-regex` (v3.0.0) — MIT ([source](https://github.com/sindresorhus/shebang-regex)) — see `node_modules/shebang-regex/`
-- `source-map-js` (v1.2.2) — BSD-3-Clause ([source](https://github.com/7rulnik/source-map-js)) — see `node_modules/source-map-js/`
+- `source-map-js` (v1.3.0) — BSD-3-Clause ([source](https://github.com/7rulnik/source-map-js)) — see `node_modules/source-map-js/`
 - `std-env` (v4.3.0) — MIT ([source](https://github.com/unjs/std-env)) — see `node_modules/std-env/`
-- `tinybench` (v6.2.2) — MIT ([source](https://github.com/tinylibs/tinybench)) — see `node_modules/tinybench/`
+- `tinybench` (v6.2.5) — MIT ([source](https://github.com/tinylibs/tinybench)) — see `node_modules/tinybench/`
 - `tinyexec` (v1.3.1) — MIT ([source](https://github.com/tinylibs/tinyexec)) — see `node_modules/tinyexec/`
 - `tinyglobby` (v0.2.17) — MIT ([source](https://github.com/SuperchupuDev/tinyglobby)) — see `node_modules/tinyglobby/`
 - `tinyrainbow` (v3.2.0) — MIT ([source](https://github.com/tinylibs/tinyrainbow)) — see `node_modules/tinyrainbow/`
 - `ts-api-utils` (v2.5.0) — MIT ([source](https://github.com/JoshuaKGoldberg/ts-api-utils)) — see `node_modules/ts-api-utils/`
-- `tslib` (v2.9.1) — 0BSD — see `node_modules/tslib/`
 - `type-check` (v0.4.0) — MIT ([source](https://github.com/gkz/type-check)) — see `node_modules/type-check/`
 - `uri-js` (v4.4.1) — BSD-2-Clause ([source](https://github.com/garycourt/uri-js)) — see `node_modules/uri-js/`
 - `which` (v2.0.2) — ISC ([source](https://github.com/isaacs/node-which)) — see `node_modules/which/`
@@ -264,7 +259,7 @@ review with `--human-review`. Do not hand-edit the dependency lists.
 
 | Category | Production | Development |
 |----------|------------|-------------|
-| Permissive | 4 | 194 |
+| Permissive | 4 | 189 |
 | Weak Copyleft | 13 | 12 |
 | Strong Copyleft | 0 | 0 |
 | Unknown/Check | 0 | 0 |
